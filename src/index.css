@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-slate-850: #0f172a;
+  --color-slate-750: #1e293b;
+  --color-slate-650: #334155;
+}
+
+html {
+  background: #f8fafc;
+  color: #1e293b;
+}
+
+html.dark {
+  background: #0f172a;
+  color: #e2e8f0;
+}
+
+body {
+  margin: 0;
+  background: inherit;
+  color: inherit;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+#root {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
